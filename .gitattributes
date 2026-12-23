@@ -1,0 +1,9 @@
+* text=auto
+*.sh text eol=lf
+*.py text eol=lf
+Makefile text eol=lf
+build.mk text eol=lf
+*.bin binary
+*.a binary
+*.png binary
+*.ico binary

@@ -1,0 +1,24 @@
+# --- ROMs y datos del juego: NUNCA se suben ---
+# (la ROM es propiedad de quien la tenga; este repositorio no incluye ninguna)
+/rom/
+*.zip
+*.key
+*.nv
+eeprom.bin
+/userdata/
+/saves/
+
+# --- Generado al compilar / ejecutar ---
+__pycache__/
+*.pyc
+/build/
+/work/
+*.log
+*.state
+state*.bin
+frame_data.csv
+/settings.ini
+*.bak*
+*.orig
+*~
+.DS_Store
