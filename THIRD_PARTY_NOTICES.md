@@ -85,6 +85,25 @@ archives carry them in `licenses/sound-decoders.txt`.
 | `third_party/dr_mp3.h` | dr_libs `dr_mp3` 0.7.4 (the same commit), by David Reid, after minimp3 by lieff | Public domain, or MIT No Attribution |
 | `third_party/dr_wav.h` | dr_libs `dr_wav` 0.14.6 (the same commit), by David Reid | Public domain, or MIT No Attribution |
 
+## Bundled prebuilt libraries and models
+
+These are stored in this repository and redistributed in the release packages:
+
+| Component | License | Used for |
+| --- | --- | --- |
+| [ncnn](https://github.com/Tencent/ncnn) (prebuilt with Vulkan, `deps/ncnn/`) | BSD-3-Clause. Copyright (C) 2017 Tencent | RIFE inference (static library linked into the game) |
+| [glslang](https://github.com/KhronosGroup/glslang) (static libraries shipped inside the ncnn package) | BSD-3-Clause. Copyright (C) 2016 The Khronos Group Inc. | Shader compilation for ncnn's Vulkan backend |
+| RIFE v4.6 model (`models/rife-v4.6/`, from [nihui/rife-ncnn-vulkan](https://github.com/nihui/rife-ncnn-vulkan)) | MIT. RIFE by Megvii (Practical-RIFE, MIT); ncnn port by nihui | Frame interpolation model loaded at run time |
+| RIFE warp shaders (`port/shaders/`, from [nihui/rife-ncnn-vulkan](https://github.com/nihui/rife-ncnn-vulkan)) | MIT. Copyright (c) 2020 nihui | Warp layer for RIFE inference |
+
+The Windows release packages also redistribute, beside the game, the unmodified MSYS2 UCRT64 binaries
+`SDL3.dll` (zlib licence), `libiconv-2.dll` (LGPL-2.1-or-later), `libz-1.dll` (zlib licence), and the
+MinGW-w64 runtime `libgcc_s_seh-1.dll`, `libstdc++-6.dll` and `libwinpthread-1.dll` (GPL-3.0 with the
+GCC Runtime Library Exception / MinGW-w64 runtime licence). For Run and Gun 2 the package also carries
+`librashader.dll` (MPL-2.0 or GPL-3.0, used under GPL-3.0) and the `shaders/` presets (see the
+slang-shaders entry below). Their licence texts travel in the package's `licenses/` folder. The package
+also carries the GPL-3.0 text (`LICENSE`) and this file.
+
 ## Downloaded at build time
 
 None of these is stored in this repository.
